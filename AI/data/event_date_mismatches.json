@@ -1,0 +1,310 @@
+[
+  {
+    "email_id": 5,
+    "subject": "PCA Chats @ Frist Late Meal until 10 PM!",
+    "missing_dates": [
+      "2026-11-04"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 52,
+    "subject": "Tiger Calisthenics Workout TN @ Dillon!",
+    "missing_dates": [
+      "2026-11-03"
+    ],
+    "found_dates": [],
+    "review_note": "Abbreviated relative date or holiday name"
+  },
+  {
+    "email_id": 168,
+    "subject": "[QUAD] IT’S HALLOWEEN, TIME TO PARTY",
+    "missing_dates": [
+      "2026-10-31"
+    ],
+    "found_dates": [],
+    "review_note": "Abbreviated relative date or holiday name"
+  },
+  {
+    "email_id": 171,
+    "subject": "[TFC] I <3 GAY HALLOWEEN FT. yende, __jess, & marian",
+    "missing_dates": [
+      "2026-10-31",
+      "2026-11-01"
+    ],
+    "found_dates": [],
+    "review_note": "Holiday or late-night event crossing midnight"
+  },
+  {
+    "email_id": 179,
+    "subject": "Free Food Outside JRR399",
+    "missing_dates": [
+      "2026-10-30"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 180,
+    "subject": "[Volunteer Opportunity] Take Action Against Sexual Assault",
+    "missing_dates": [
+      "2026-10-30"
+    ],
+    "found_dates": [
+      "2026-10-31"
+    ],
+    "review_note": "Label or source wording needs review"
+  },
+  {
+    "email_id": 189,
+    "subject": "Witherspoon PCA Chats -- ASK A CAREER QUESTION FOR A SWEET TREAT! 🍬",
+    "missing_dates": [
+      "2026-10-30"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 207,
+    "subject": "Still Time to Apply! Join Us Friday for an Application Workshop + Jules Pizza!",
+    "missing_dates": [
+      "2026-10-30"
+    ],
+    "found_dates": [
+      "2026-11-01",
+      "2026-11-06"
+    ],
+    "review_note": "Bare weekday resolves to the following week"
+  },
+  {
+    "email_id": 269,
+    "subject": "Latin Partner Dancing this Halloweekend with Tiger Tumbao!!",
+    "missing_dates": [
+      "2026-10-30"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 406,
+    "subject": "[FREE FOOD] COOKIES AND FRUIT IN FRIST 302",
+    "missing_dates": [
+      "2026-10-26"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 434,
+    "subject": "[FREE PIZZA & CIDER] Education Studies Minor Open House",
+    "missing_dates": [
+      "2026-11-09"
+    ],
+    "found_dates": [
+      "2026-10-30"
+    ],
+    "review_note": "Label or source wording needs review"
+  },
+  {
+    "email_id": 517,
+    "subject": "[TFC]✶[UNVRS]✶[TONIGHT]",
+    "missing_dates": [
+      "2026-11-24"
+    ],
+    "found_dates": [
+      "2026-11-23"
+    ],
+    "review_note": "Holiday or late-night event crossing midnight"
+  },
+  {
+    "email_id": 523,
+    "subject": "4:30 — FREE EVA",
+    "missing_dates": [
+      "2026-11-23"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 559,
+    "subject": "Studying Orgo???",
+    "missing_dates": [
+      "2026-11-21"
+    ],
+    "found_dates": [
+      "2026-11-23"
+    ],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 580,
+    "subject": "arch sing at 8",
+    "missing_dates": [
+      "2026-11-20"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 622,
+    "subject": "50% off at Coffee Club Tomorrow: Winter Drink Launch Celebration!!",
+    "missing_dates": [
+      "2026-11-20"
+    ],
+    "found_dates": [
+      "2026-11-21",
+      "2026-11-27"
+    ],
+    "review_note": "After-midnight send conflicts with “tomorrow (Friday!)”"
+  },
+  {
+    "email_id": 654,
+    "subject": "DEBATE - Optimism for the Future - Whig Hall 5pm",
+    "missing_dates": [
+      "2026-11-19"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 683,
+    "subject": "FREE DRINK AND OLIVES AT CHANCELLOR GREEN 105",
+    "missing_dates": [
+      "2026-11-18"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 715,
+    "subject": "[TFC] WORDS THAT RHYME WITH DEAN TMR @ 11",
+    "missing_dates": [
+      "2026-11-19"
+    ],
+    "found_dates": [],
+    "review_note": "Abbreviated relative date or holiday name"
+  },
+  {
+    "email_id": 731,
+    "subject": "Homemade Mexican Food in Campus Club!",
+    "missing_dates": [
+      "2026-11-17"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 765,
+    "subject": "FREE BAGELS & COFFEE UNTIL 11AM",
+    "missing_dates": [
+      "2026-11-17"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 801,
+    "subject": "🎭🥐 Audition for “Amélie”!!! 💌🎭",
+    "missing_dates": [
+      "2026-12-01",
+      "2026-12-02"
+    ],
+    "found_dates": [
+      "2027-04-15",
+      "2027-04-16",
+      "2027-04-17",
+      "2027-04-18"
+    ],
+    "review_note": "Label or source wording needs review"
+  },
+  {
+    "email_id": 876,
+    "subject": "Yavneh Study Break",
+    "missing_dates": [
+      "2026-11-14"
+    ],
+    "found_dates": [
+      "2026-11-21"
+    ],
+    "review_note": "Bare weekday resolves to the following week"
+  },
+  {
+    "email_id": 911,
+    "subject": "Free food, utensils in Campus Club - Please take everything!",
+    "missing_dates": [
+      "2026-11-13"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 918,
+    "subject": "[free food!] Free House of Cupcakes at Frist 228!",
+    "missing_dates": [
+      "2026-11-13"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 992,
+    "subject": "NSBE GBM [POSTPONED TILL 6PM]",
+    "missing_dates": [
+      "2026-11-12"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 1012,
+    "subject": "[LOCATION CHANGE] PUMBSxPNN Alumni Panel in JRR399",
+    "missing_dates": [
+      "2026-11-12"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 1042,
+    "subject": "CJL TJs + Trivia @8pm!!",
+    "missing_dates": [
+      "2026-11-12"
+    ],
+    "found_dates": [
+      "2026-11-19"
+    ],
+    "review_note": "Bare weekday resolves to the following week"
+  },
+  {
+    "email_id": 1251,
+    "subject": "Witherspoon PCA Chats -- ASK A CAREER QUESTION FOR A SWEET TREAT! 🍬",
+    "missing_dates": [
+      "2026-11-06"
+    ],
+    "found_dates": [],
+    "review_note": "Event day is implicit or underspecified in the subject and body"
+  },
+  {
+    "email_id": 1482,
+    "subject": "[FREE POPPI] Body Hype Fall 2026 Show | NEXUS",
+    "missing_dates": [
+      "2026-12-05"
+    ],
+    "found_dates": [
+      "2026-12-03",
+      "2026-12-04",
+      "2027-04-26"
+    ],
+    "review_note": "Label or source wording needs review"
+  },
+  {
+    "email_id": 1530,
+    "subject": "st0490@princeton.edu",
+    "missing_dates": [
+      "2026-12-08"
+    ],
+    "found_dates": [],
+    "review_note": "Space inside the month name"
+  }
+]

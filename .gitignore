@@ -1,0 +1,7 @@
+credentials.yaml
+emails.json
+new_emails.json
+/AI/data/events.json
+# Local BERT date/time correlation analysis
+/AI/transformer/analyze_schedule_correlation.py
+/AI/transformer/schedule_correlation_results/
